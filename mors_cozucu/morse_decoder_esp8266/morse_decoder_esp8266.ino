@@ -2,8 +2,8 @@
   By King-Size26
   Mors Kodu Çözücü - ESP8266
   ---------------------------
-  Nokta butonu  : D6 = GPIO12
-  Çizgi butonu  : D7 = GPIO13
+  Short butonu  : D6 = GPIO12
+  Long butonu  : D7 = GPIO13
   Reset butonu  : D3 = GPIO0
   Buzzer/PAM    : D5 = GPIO14
   LCD SDA       : D2 = GPIO4
